@@ -531,3 +531,7 @@ Bu proje, hakikatin ve sükunetin evrensel mülk olduğuna inanılarak **[MIT Li
 *Gürültüyü sustur, derya ol, eserini inşa et.*
 
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
